@@ -1,0 +1,6 @@
+.DS_Store
+.env
+**/*.key
+**/*.pem
+**/secrets*
+**/auth-profiles.json
